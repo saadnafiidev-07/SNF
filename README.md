@@ -8,6 +8,36 @@ manage a customer account.
 > password, delete account) are connected to a PHP + MySQL backend. Products, cart,
 > wishlist and orders still run on demo data in the browser. See the [roadmap](#roadmap).
 
+## Screenshots
+
+### Home page (light and dark theme)
+
+| Light | Dark |
+|-------|------|
+| ![Home, light theme](screenshots/home-light.png) | ![Home, dark theme](screenshots/home-dark.png) |
+
+### Language switcher (English, Français, العربية)
+
+<p align="center">
+  <img src="screenshots/language-switcher.png" alt="Language switcher" width="320">
+</p>
+
+### Account
+
+| Register | Log in |
+|----------|--------|
+| ![Register page](screenshots/register.png) | ![Login page](screenshots/login.png) |
+
+### Shop
+
+![Shop page with filters, search and sorting](screenshots/shop.png)
+
+### Cart and checkout
+
+![Shopping cart](screenshots/cart.png)
+
+![Checkout page](screenshots/checkout.png)
+
 ## Features
 
 **Storefront**
@@ -57,7 +87,8 @@ SNF/
 │   ├── includes/        bootstrap.php (config, JSON helpers, PDO, sessions)
 │   └── config/          config.php (database settings)
 ├── database/            schema.sql, seed.sql
-└── documentation/       Setup guide and API reference
+├── documentation/       Setup guide and API reference
+└── screenshots/         Images used in this README
 ```
 
 ## Configuration
