@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="SNF - Discover quality products and enjoy a better online shopping experience.">
+    <meta name="theme-color" content="#f7f5f0">
+
+    <title>SNF | Home</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/style.css?v=20261212">
+    <link rel="stylesheet" href="../css/responsive.css?v=20261212">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+    <div class="container">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="SNF Home">SNF<span>.</span></a>
+
+            <button class="mobile-menu-toggle icon-btn" id="mobileMenuToggle"
+                    type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active" aria-current="page" data-i18n="nav.home">Home</a></li>
+                <li><a href="shop.html" data-i18n="nav.shop">Shop</a></li>
+                <li><a href="index.html#categories" data-i18n="nav.categories">Categories</a></li>
+                <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+                <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                <li class="nav-menu-auth" data-auth="out">
+                    <a href="login.html" class="btn btn-outline" data-i18n="nav.login">Log in</a>
+                    <a href="register.html" class="btn btn-primary" data-i18n="nav.signup">Sign up</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="lang-menu" id="langMenu">
+                    <button class="lang-trigger" id="langTrigger" type="button"
+                            aria-haspopup="listbox" aria-expanded="false" aria-controls="langList"
+                            aria-label="Choose language">
+                        <i class="fas fa-globe" aria-hidden="true"></i>
+                        <span class="lang-current" id="langCurrent">EN</span>
+                        <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+                    </button>
+
+                    <ul class="lang-list" id="langList" role="listbox" aria-label="Language" hidden>
+                        <li role="option" tabindex="-1" data-lang="en" aria-selected="true">
+                            <span class="lang-code">EN</span>
+                            <span class="lang-name">English</span>
+                            <i class="fas fa-check lang-check" aria-hidden="true"></i>
+                        </li>
+                        <li role="option" tabindex="-1" data-lang="fr" aria-selected="false">
+                            <span class="lang-code">FR</span>
+                            <span class="lang-name">Français</span>
+                            <i class="fas fa-check lang-check" aria-hidden="true"></i>
+                        </li>
+                        <li role="option" tabindex="-1" data-lang="ar" aria-selected="false">
+                            <span class="lang-code">AR</span>
+                            <span class="lang-name" lang="ar">العربية</span>
+                            <i class="fas fa-check lang-check" aria-hidden="true"></i>
+                        </li>
+                    </ul>
+
+                    <select id="languageSelect" hidden aria-hidden="true" tabindex="-1">
+                        <option value="en">EN</option>
+                        <option value="fr">FR</option>
+                        <option value="ar">AR</option>
+                    </select>
+                </div>
+
+                <button class="icon-btn header-icon-btn" id="themeToggle" type="button"
+                        aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <a href="cart.html" class="icon-btn header-icon-btn cart-icon-btn"
+                   aria-label="Shopping cart" title="Shopping cart">
+                    <i class="fas fa-bag-shopping"></i>
+                    <span id="cartCount" class="cart-count" hidden aria-live="polite">0</span>
+                </a>
+
+                <div class="nav-auth" data-auth="out">
+                    <a href="login.html" class="btn btn-outline btn-sm" data-i18n="nav.login">Log in</a>
+                    <a href="register.html" class="btn btn-primary btn-sm" data-i18n="nav.signup">Sign up</a>
+                </div>
+
+                <a href="account.html" class="nav-account" id="navAccount" data-auth="in" hidden
+                   aria-label="My account" title="My account">
+                    <span class="nav-avatar" id="navAvatar" aria-hidden="true"><i class="fas fa-user"></i></span>
+                    <span class="nav-account-name" id="navAccountName"></span>
+                </a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero-section">
+            <div class="container hero-container">
+
+                <div class="hero-content fade-in">
+                    <span class="badge" data-i18n="hero.badge">
+                        NEW COLLECTION
+                    </span>
+
+                    <h1 data-i18n="hero.title">
+                        Discover Your Perfect Style
+                    </h1>
+
+                    <p data-i18n="hero.description">
+                        Explore our exclusive collection of quality products designed for your everyday lifestyle.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="shop.html" class="btn btn-primary" data-i18n="hero.shop">
+                            Shop Now
+                        </a>
+
+                        <a href="#categories" class="btn btn-outline" data-i18n="hero.explore">
+                            Explore Categories
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <h3>500+</h3>
+                            <p data-i18n="hero.products">Products</p>
+                        </div>
+
+                        <div>
+                            <h3>10K+</h3>
+                            <p data-i18n="hero.customers">Happy Customers</p>
+                        </div>
+
+                        <div>
+                            <h3>4.9/5</h3>
+                            <p data-i18n="hero.rating">Customer Rating</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="../assets/images/hero.jpg"
+                         alt="SNF product collection"
+                         loading="eager">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <h2 class="section-title" data-i18n="categories.title">
+                        Shop By Category
+                    </h2>
+
+                    <p class="section-description" data-i18n="categories.description">
+                        Find everything you need in one place.
+                    </p>
+                    </div>
+                </div>
+
+                <div class="categories-grid">
+
+                    <a href="shop.html?category=electronics" class="category-card">
+                        <img src="../assets/images/electronics.jpg"
+                             alt="Electronics"
+                             loading="lazy">
+                        <div class="category-overlay">
+                            <h3 data-i18n="categories.electronics">Electronics</h3>
+                            <span data-i18n="common.explore">Explore Now</span>
+                        </div>
+                    </a>
+
+                    <a href="shop.html?category=fashion" class="category-card">
+                        <img src="../assets/images/fashion.jpg"
+                             alt="Fashion"
+                             loading="lazy">
+                        <div class="category-overlay">
+                            <h3 data-i18n="categories.fashion">Fashion</h3>
+                            <span data-i18n="common.explore">Explore Now</span>
+                        </div>
+                    </a>
+
+                    <a href="shop.html?category=home" class="category-card">
+                        <img src="../assets/images/home.jpg"
+                             alt="Home and Living"
+                             loading="lazy">
+                        <div class="category-overlay">
+                            <h3 data-i18n="categories.home">Home & Living</h3>
+                            <span data-i18n="common.explore">Explore Now</span>
+                        </div>
+                    </a>
+
+                    <a href="shop.html?category=accessories" class="category-card">
+                        <img src="../assets/images/accessories.jpg"
+                             alt="Accessories"
+                             loading="lazy">
+                        <div class="category-overlay">
+                            <h3 data-i18n="categories.accessories">Accessories</h3>
+                            <span data-i18n="common.explore">Explore Now</span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+
+                        <h2 class="section-title" data-i18n="featured.title">
+                            Featured Products
+                        </h2>
+
+                        <p class="section-description" data-i18n="featured.description">
+                            Discover our most popular products.
+                        </p>
+                    </div>
+
+                    <a href="shop.html"
+                       class="btn btn-outline"
+                       data-i18n="featured.viewAll">
+                        View All Products
+                    </a>
+                </div>
+
+                <div class="products-grid" id="featuredProducts">
+                    <div class="empty-state">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p data-i18n="common.loading">Loading products...</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROMOTION -->
+        <section class="section">
+            <div class="container">
+
+                <div class="promo-banner">
+
+                    <div class="promo-content">
+                        <span class="badge" data-i18n="promo.badge">SPECIAL OFFER</span>
+
+                        <h2 data-i18n="promo.title">
+                            Upgrade Your Lifestyle
+                        </h2>
+
+                        <p data-i18n="promo.description">
+                            Discover exclusive deals and enjoy amazing products at special prices.
+                        </p>
+
+                        <a href="shop.html"
+                           class="btn btn-primary"
+                           data-i18n="promo.button">
+                            Discover Offers
+                        </a>
+                    </div>
+
+                    <div class="promo-image">
+                        <img src="../assets/images/promo.jpg"
+                             alt="SNF special offers"
+                             loading="lazy">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY CHOOSE US -->
+        <section class="section" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <h2 class="section-title" data-i18n="why.title">
+                        Why Choose Us?
+                    </h2>
+
+                    <p class="section-description" data-i18n="why.description">
+                        We make online shopping simple, secure and enjoyable.
+                    </p>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck-fast"></i>
+                        </div>
+                        <h3 data-i18n="why.shipping">Fast Delivery</h3>
+                        <p data-i18n="why.shippingDescription">
+                            Quick and reliable delivery directly to your door.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-halved"></i>
+                        </div>
+                        <h3 data-i18n="why.secure">Secure Payment</h3>
+                        <p data-i18n="why.secureDescription">
+                            Your transactions are protected with secure payment methods.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3 data-i18n="why.quality">Premium Quality</h3>
+                        <p data-i18n="why.qualityDescription">
+                            Carefully selected products with excellent quality.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 data-i18n="why.support">Customer Support</h3>
+                        <p data-i18n="why.supportDescription">
+                            Our team is ready to help whenever you need us.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="section newsletter-section">
+            <div class="container">
+
+                <div class="newsletter-content text-center">
+                    <i class="far fa-envelope newsletter-icon"></i>
+
+                    <h2 data-i18n="newsletter.title">
+                        Stay Updated!
+                    </h2>
+
+                    <p data-i18n="newsletter.description">
+                        Subscribe to receive exclusive offers and new arrivals.
+                    </p>
+
+                    <form novalidate id="newsletterForm" class="newsletter-form">
+                        <input type="email"
+                               id="newsletterEmail"
+                               class="form-control"
+                               placeholder="Enter your email"
+                               data-i18n-placeholder="newsletter.placeholder"
+                               autocomplete="email"
+                               required>
+
+                        <button type="submit"
+                                class="btn btn-primary"
+                                data-i18n="newsletter.button">
+                            Subscribe
+                        </button>
+                    </form>
+
+                    <p id="newsletterMessage" aria-live="polite"></p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- BRAND -->
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">SNF<span>.</span></a>
+
+                    <p class="footer-description" data-i18n="footer.description">
+                        Your destination for quality products and a better shopping experience.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+                <div class="footer-links">
+
+                    <h3 data-i18n="footer.quickLinks">Quick Links</h3>
+
+                    <a href="index.html" data-i18n="nav.home">Home</a>
+                    <a href="shop.html" data-i18n="nav.shop">Shop</a>
+                    <a href="index.html#about" data-i18n="nav.about">About</a>
+                    <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+
+                </div>
+
+
+                <!-- CUSTOMER SERVICE -->
+                <div class="footer-links">
+
+                    <h3 data-i18n="footer.customerService">Customer Service</h3>
+
+                    <a href="account.html" data-i18n="footer.myAccount">My Account</a>
+                    <a href="cart.html" data-i18n="footer.myCart">My Cart</a>
+                    <a href="checkout.html" data-i18n="footer.checkout">Checkout</a>
+
+                </div>
+
+
+                <!-- CONTACT -->
+                <div class="footer-contact">
+
+                    <h3 data-i18n="footer.contact">Contact Us</h3>
+
+                    <p>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        support@snf-store.com
+                    </p>
+
+                    <p>
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        +212 600 000 000
+                    </p>
+
+                    <p>
+                        <i class="fas fa-location-dot" aria-hidden="true"></i>
+                        <span data-i18n="footer.location">Casablanca, Morocco</span>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COPYRIGHT -->
+            <div class="footer-bottom">
+
+                <p>
+                    &copy;
+                    <span id="currentYear">2026</span>
+                    SNF.
+                    <span data-i18n="footer.rights">All Rights Reserved.</span>
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/ui.js?v=20261212" defer></script>
+    <script src="../js/api.js?v=20261212" defer></script>
+    <script src="../js/main.js?v=20261212" defer></script>
+    <script src="../js/shop.js?v=20261212" defer></script>
+
+</body>
+</html>

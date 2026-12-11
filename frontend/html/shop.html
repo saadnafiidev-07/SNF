@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the SNF collection and discover quality products.">
+    <meta name="author" content="SNF">
+
+    <title>Shop | SNF</title>
+
+    <!-- Google Fonts -->
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../css/style.css?v=20261212">
+    <link rel="stylesheet" href="../css/shop.css?v=20261212">
+    <link rel="stylesheet" href="../css/responsive.css?v=20261212">
+
+    <!-- Favicon -->
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+    <div class="container">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="SNF Home">SNF<span>.</span></a>
+
+            <button class="mobile-menu-toggle icon-btn" id="mobileMenuToggle"
+                    type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="shop.html" class="active" aria-current="page" data-i18n="nav.shop">Shop</a></li>
+                <li><a href="index.html#categories" data-i18n="nav.categories">Categories</a></li>
+                <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+                <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                <li class="nav-menu-auth" data-auth="out">
+                    <a href="login.html" class="btn btn-outline" data-i18n="nav.login">Log in</a>
+                    <a href="register.html" class="btn btn-primary" data-i18n="nav.signup">Sign up</a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="lang-menu" id="langMenu">
+                    <button class="lang-trigger" id="langTrigger" type="button"
+                            aria-haspopup="listbox" aria-expanded="false" aria-controls="langList"
+                            aria-label="Choose language">
+                        <i class="fas fa-globe" aria-hidden="true"></i>
+                        <span class="lang-current" id="langCurrent">EN</span>
+                        <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+                    </button>
+
+                    <ul class="lang-list" id="langList" role="listbox" aria-label="Language" hidden>
+                        <li role="option" tabindex="-1" data-lang="en" aria-selected="true">
+                            <span class="lang-code">EN</span>
+                            <span class="lang-name">English</span>
+                            <i class="fas fa-check lang-check" aria-hidden="true"></i>
+                        </li>
+                        <li role="option" tabindex="-1" data-lang="fr" aria-selected="false">
+                            <span class="lang-code">FR</span>
+                            <span class="lang-name">Français</span>
+                            <i class="fas fa-check lang-check" aria-hidden="true"></i>
+                        </li>
+                        <li role="option" tabindex="-1" data-lang="ar" aria-selected="false">
+                            <span class="lang-code">AR</span>
+                            <span class="lang-name" lang="ar">العربية</span>
+                            <i class="fas fa-check lang-check" aria-hidden="true"></i>
+                        </li>
+                    </ul>
+
+                    <select id="languageSelect" hidden aria-hidden="true" tabindex="-1">
+                        <option value="en">EN</option>
+                        <option value="fr">FR</option>
+                        <option value="ar">AR</option>
+                    </select>
+                </div>
+
+                <button class="icon-btn header-icon-btn" id="themeToggle" type="button"
+                        aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <a href="cart.html" class="icon-btn header-icon-btn cart-icon-btn"
+                   aria-label="Shopping cart" title="Shopping cart">
+                    <i class="fas fa-bag-shopping"></i>
+                    <span id="cartCount" class="cart-count" hidden aria-live="polite">0</span>
+                </a>
+
+                <div class="nav-auth" data-auth="out">
+                    <a href="login.html" class="btn btn-outline btn-sm" data-i18n="nav.login">Log in</a>
+                    <a href="register.html" class="btn btn-primary btn-sm" data-i18n="nav.signup">Sign up</a>
+                </div>
+
+                <a href="account.html" class="nav-account" id="navAccount" data-auth="in" hidden
+                   aria-label="My account" title="My account">
+                    <span class="nav-avatar" id="navAvatar" aria-hidden="true"><i class="fas fa-user"></i></span>
+                    <span class="nav-account-name" id="navAccountName"></span>
+                </a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- SHOP HERO -->
+        <section class="shop-header">
+            <div class="container">
+
+                <h1 data-i18n="shop.title">Explore Our Collection</h1>
+
+                <p data-i18n="shop.description">
+                    Discover quality products selected just for you.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- BREADCRUMB -->
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+
+                <a href="index.html" data-i18n="nav.home">Home</a>
+
+                <i class="fas fa-chevron-right" aria-hidden="true"></i>
+
+                <span data-i18n="nav.shop">Shop</span>
+
+            </nav>
+        </div>
+
+
+        <!-- SHOP SECTION -->
+        <section class="container section">
+
+            <div class="shop-layout">
+
+                <!-- SIDEBAR FILTERS -->
+                <aside class="shop-sidebar">
+
+                    <div class="flex align-center justify-between">
+                        <h2 data-i18n="shop.filters">Filters</h2>
+
+                        <button type="button" id="clearFilters" class="btn btn-outline">
+                            <span data-i18n="shop.clear">Clear All</span>
+                        </button>
+                    </div>
+
+
+                    <!-- CATEGORY FILTER -->
+                    <div class="filter-section">
+
+                        <h3 data-i18n="shop.categories">Categories</h3>
+
+                        <label class="filter-option">
+                            <input type="radio" name="category" value="all" checked>
+                            <span data-i18n="shop.allCategories">All Products</span>
+                        </label>
+
+                        <label class="filter-option">
+                            <input type="radio" name="category" value="electronics">
+                            <span data-i18n="categories.electronics">Electronics</span>
+                        </label>
+
+                        <label class="filter-option">
+                            <input type="radio" name="category" value="fashion">
+                            <span data-i18n="categories.fashion">Fashion</span>
+                        </label>
+
+                        <label class="filter-option">
+                            <input type="radio" name="category" value="home">
+                            <span data-i18n="categories.home">Home & Living</span>
+                        </label>
+
+                        <label class="filter-option">
+                            <input type="radio" name="category" value="accessories">
+                            <span data-i18n="categories.accessories">Accessories</span>
+                        </label>
+
+                    </div>
+
+
+                    <!-- PRICE FILTER -->
+                    <div class="filter-section">
+
+                        <h3 data-i18n="shop.price">Price Range</h3>
+
+                        <input
+                            type="range"
+                            id="priceFilter"
+                            class="price-filter"
+                            min="0"
+                            max="5000"
+                            step="50"
+                            value="5000"
+                            aria-label="Maximum price">
+
+                        <div class="price-values">
+                            <span>0 MAD</span>
+                            <strong id="priceValue">5000 MAD</strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- RATING FILTER -->
+                    <div class="filter-section">
+
+                        <h3 data-i18n="shop.rating">Customer Rating</h3>
+
+                        <label class="filter-option">
+                            <input type="radio" name="rating" value="0" checked>
+                            <span data-i18n="shop.allRatings">All Ratings</span>
+                        </label>
+
+                        <label class="filter-option">
+                            <input type="radio" name="rating" value="4">
+                            <span>★★★★☆ 4+</span>
+                        </label>
+
+                        <label class="filter-option">
+                            <input type="radio" name="rating" value="3">
+                            <span>★★★☆☆ 3+</span>
+                        </label>
+
+                    </div>
+
+
+                    <!-- AVAILABILITY FILTER -->
+                    <div class="filter-section">
+
+                        <h3 data-i18n="shop.availability">Availability</h3>
+
+                        <label class="filter-option">
+                            <input type="checkbox" id="inStockFilter">
+                            <span data-i18n="shop.inStock">In Stock Only</span>
+                        </label>
+
+                    </div>
+
+                </aside>
+
+
+                <!-- PRODUCTS AREA -->
+                <div class="shop-main">
+
+                    <!-- TOOLBAR -->
+                    <div class="shop-toolbar">
+
+                        <div class="shop-results">
+                            <span data-i18n="shop.showing">Showing</span>
+                            <strong id="productsCount">0</strong>
+                            <span data-i18n="shop.products">products</span>
+                        </div>
+
+                        <div class="shop-actions">
+
+                            <!-- SEARCH -->
+                            <div class="shop-search">
+
+                                <i class="fas fa-search" aria-hidden="true"></i>
+
+                                <input
+                                    type="search"
+                                    id="shopSearch"
+                                    placeholder="Search products..."
+                                    data-i18n-placeholder="shop.searchPlaceholder"
+                                    aria-label="Search products">
+
+                            </div>
+
+
+                            <!-- SORTING -->
+                            <select
+                                id="sortProducts"
+                                class="shop-sort"
+                                aria-label="Sort products">
+
+                                <option value="default" data-i18n="shop.sortDefault">
+                                    Default Sorting
+                                </option>
+
+                                <option value="price-low" data-i18n="shop.sortPriceLow">
+                                    Price: Low to High
+                                </option>
+
+                                <option value="price-high" data-i18n="shop.sortPriceHigh">
+                                    Price: High to Low
+                                </option>
+
+                                <option value="name" data-i18n="shop.sortName">
+                                    Name: A to Z
+                                </option>
+
+                                <option value="rating" data-i18n="shop.sortRating">
+                                    Highest Rated
+                                </option>
+
+                                <option value="newest" data-i18n="shop.sortNewest">
+                                    Newest First
+                                </option>
+
+                            </select>
+
+                        </div>
+                    </div>
+
+
+                    <!-- ACTIVE FILTERS -->
+                    <div
+                        id="activeFilters"
+                        class="active-filters"
+                        aria-live="polite">
+                    </div>
+
+
+                    <!-- PRODUCTS GRID -->
+                    <div class="products-grid" id="shopProducts">
+
+                        <div class="empty-state">
+                            <i class="fas fa-spinner fa-spin" aria-hidden="true"></i>
+
+                            <h3 data-i18n="shop.loading">
+                                Loading Products...
+                            </h3>
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMPTY STATE -->
+                    <div id="shopEmptyState" class="empty-state" hidden>
+
+                        <i class="fas fa-box-open" aria-hidden="true"></i>
+
+                        <h3 data-i18n="shop.noProducts">No Products Found</h3>
+
+                        <p data-i18n="shop.noProductsDesc">
+                            Try changing your search or filters.
+                        </p>
+
+                        <button type="button" id="resetSearch" class="btn btn-primary">
+                            <span data-i18n="shop.reset">Reset Filters</span>
+                        </button>
+
+                    </div>
+
+
+                    <!-- PAGINATION -->
+                    <nav
+                        class="pagination"
+                        id="shopPagination"
+                        aria-label="Products pagination">
+
+                        <button
+                            type="button"
+                            id="prevPage"
+                            aria-label="Previous page"
+                            disabled>
+                            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+
+                        <div id="paginationNumbers"></div>
+
+                        <button
+                            type="button"
+                            id="nextPage"
+                            aria-label="Next page">
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+
+                    </nav>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- BRAND -->
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">SNF<span>.</span></a>
+
+                    <p class="footer-description" data-i18n="footer.description">
+                        Your destination for quality products and a better shopping experience.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+                <div class="footer-links">
+
+                    <h3 data-i18n="footer.quickLinks">Quick Links</h3>
+
+                    <a href="index.html" data-i18n="nav.home">Home</a>
+                    <a href="shop.html" data-i18n="nav.shop">Shop</a>
+                    <a href="index.html#about" data-i18n="nav.about">About</a>
+                    <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+
+                </div>
+
+
+                <!-- CUSTOMER SERVICE -->
+                <div class="footer-links">
+
+                    <h3 data-i18n="footer.customerService">Customer Service</h3>
+
+                    <a href="account.html" data-i18n="footer.myAccount">My Account</a>
+                    <a href="cart.html" data-i18n="footer.myCart">My Cart</a>
+                    <a href="checkout.html" data-i18n="footer.checkout">Checkout</a>
+
+                </div>
+
+
+                <!-- CONTACT -->
+                <div class="footer-contact">
+
+                    <h3 data-i18n="footer.contact">Contact Us</h3>
+
+                    <p>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        support@snf-store.com
+                    </p>
+
+                    <p>
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        +212 600 000 000
+                    </p>
+
+                    <p>
+                        <i class="fas fa-location-dot" aria-hidden="true"></i>
+                        <span data-i18n="footer.location">Casablanca, Morocco</span>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COPYRIGHT -->
+            <div class="footer-bottom">
+
+                <p>
+                    &copy;
+                    <span id="currentYear">2026</span>
+                    SNF.
+                    <span data-i18n="footer.rights">All Rights Reserved.</span>
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/ui.js?v=20261212" defer></script>
+    <script src="../js/api.js?v=20261212" defer></script>
+    <script src="../js/main.js?v=20261212" defer></script>
+    <script src="../js/shop.js?v=20261212" defer></script>
+
+</body>
+</html>
